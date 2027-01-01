@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
-<.themebtn{position:static!important;flex:0 0 100%!important;order:-1!important;margin:0 0 12px!important}style>
+<style>
 :root{
   --bg:#0a0d12;--bg-soft:#0d1219;--surface:#111823;--surface-2:#161f2c;
   --line:rgba(255,255,255,.07);--line-strong:rgba(255,255,255,.14);
@@ -44,7 +44,7 @@ button{font:inherit}
 .hero h1{font-size:clamp(25px,6.2vw,42px);line-height:1.25;margin:14px 0 10px;font-weight:700;letter-spacing:-.5px}
 .hero h1 span{color:var(--brand)}
 .lede{max-width:660px;margin:0 auto;color:var(--muted);font-size:clamp(13.5px,3.3vw,15px)}
-.themebtn{position:static;margin:0 auto 12px;display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:99px;background:var(--surface);border:1px solid var(--line-strong);color:var(--muted);font-size:12px;cursor:pointer;transition:all .2s}
+.themebtn{position:static;display:block;width:max-content;margin:0 auto 12px;align-items:center;gap:7px;padding:7px 12px;border-radius:99px;background:var(--surface);border:1px solid var(--line-strong);color:var(--muted);font-size:12px;cursor:pointer;transition:all .2s}
 .themebtn:hover{color:var(--text);border-color:var(--brand)}
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));padding:clamp(16px,3vw,28px) 0 50px}
 .card{background:linear-gradient(180deg,var(--surface),var(--bg-soft));border:1px solid var(--line);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px}
